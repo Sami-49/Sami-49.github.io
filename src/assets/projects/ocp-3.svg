@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1400" viewBox="0 0 900 1400">
+  <defs>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1f0b2e" />
+      <stop offset="55%" stop-color="#5b1c9e" />
+      <stop offset="100%" stop-color="#b98cff" stop-opacity="0.9" />
+    </linearGradient>
+    <linearGradient id="g2fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b98cff" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#b98cff" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1400" fill="url(#g2)" />
+  <rect width="900" height="1400" fill="black" opacity="0.08" />
+  
+    <rect x="0" y="0" width="900" height="126" fill="rgba(255,255,255,0.06)" />
+    <circle cx="22.5" cy="63" r="19.6" fill="#ff5f56" />
+    <circle cx="45" cy="63" r="19.6" fill="#ffbd2e" />
+    <circle cx="67.5" cy="63" r="19.6" fill="#27c93f" />
+  <rect x="72" y="308" width="423" height="63" rx="28" fill="rgba(255,255,255,0.08)" /><rect x="72" y="462" width="522.0000000000001" height="63" rx="28" fill="rgba(255,255,255,0.13)" /><rect x="72" y="616" width="621" height="63" rx="28" fill="rgba(255,255,255,0.18)" /><rect x="72" y="770" width="225" height="63" rx="28" fill="rgba(255,255,255,0.08)" /><rect x="72" y="924" width="324" height="63" rx="28" fill="rgba(255,255,255,0.13)" /><rect x="72" y="1078" width="423" height="63" rx="28" fill="rgba(255,255,255,0.18)" /><path d="M 72 1190 L 180 1120.851196050665 L 288 819.1667772991151 L 395.99999999999994 720.1271054150621 L 503.99999999999994 1053.0864058825264 L 612 868.0765666277935 L 719.9999999999999 705.2144591545429 L 828 988.0619422315392" fill="none" stroke="#b98cff" stroke-width="3" opacity="0.85" /><path d="M 72 1190 L 180 1120.851196050665 L 288 819.1667772991151 L 395.99999999999994 720.1271054150621 L 503.99999999999994 1053.0864058825264 L 612 868.0765666277935 L 719.9999999999999 705.2144591545429 L 828 988.0619422315392 L 828 1288 L 72 1288 Z" fill="url(#g2fade)" opacity="0.35" />
+  <text x="72" y="1316" font-family="Arial, sans-serif" font-size="72.8" font-weight="700" fill="#ffffff" opacity="0.92">OCP Solutions Academy</text>
+  <text x="72" y="1379" font-family="Arial, sans-serif" font-size="44.800000000000004" fill="#ffffff" opacity="0.6">Screen 3</text>
+</svg>

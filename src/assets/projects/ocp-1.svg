@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700">
+  <defs>
+    <linearGradient id="g0" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a0b2e" />
+      <stop offset="55%" stop-color="#3a1c71" />
+      <stop offset="100%" stop-color="#7621b0" stop-opacity="0.9" />
+    </linearGradient>
+    <linearGradient id="g0fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7621b0" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#7621b0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="700" fill="url(#g0)" />
+  <rect width="1000" height="700" fill="black" opacity="0.08" />
+  
+    <rect x="0" y="0" width="1000" height="63" fill="rgba(255,255,255,0.06)" />
+    <circle cx="25" cy="31.5" r="9.8" fill="#ff5f56" />
+    <circle cx="50" cy="31.5" r="9.8" fill="#ffbd2e" />
+    <circle cx="75" cy="31.5" r="9.8" fill="#27c93f" />
+  <rect x="80" y="154" width="250" height="31.5" rx="14" fill="rgba(255,255,255,0.08)" /><rect x="80" y="231" width="360" height="31.5" rx="14" fill="rgba(255,255,255,0.13)" /><rect x="80" y="308" width="470" height="31.5" rx="14" fill="rgba(255,255,255,0.18)" /><rect x="80" y="385" width="580.0000000000001" height="31.5" rx="14" fill="rgba(255,255,255,0.08)" /><rect x="80" y="350" width="500" height="266" rx="28" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)" stroke-width="1.5" /><circle cx="720" cy="476.00000000000006" r="112" fill="none" stroke="#7621b0" stroke-width="14" opacity="0.7" />
+  <text x="80" y="658" font-family="Arial, sans-serif" font-size="36.4" font-weight="700" fill="#ffffff" opacity="0.92">OCP Solutions Academy</text>
+  <text x="80" y="689.5" font-family="Arial, sans-serif" font-size="22.400000000000002" fill="#ffffff" opacity="0.6">Screen 1</text>
+</svg>
