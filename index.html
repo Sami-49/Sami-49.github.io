@@ -1,38 +1,250 @@
+
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#0C0C0C" />
-    <meta name="description" content="Portfolio of Sami Youssef -- engineering student working across Data, AI, Digital Transformation and digital products." />
+
+    <meta
+      name="description"
+      content="Portfolio of Sami Youssef -- engineering student working across Data, AI, Digital Transformation and digital products."
+    />
+
     <title>Sami Youssef | Data, AI & Digital Transformation</title>
+
     <link rel="canonical" href="https://sami-49.github.io/" />
 
+    <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://sami-49.github.io/" />
-    <meta property="og:title" content="Sami Youssef | Data, AI & Digital Transformation" />
-    <meta property="og:description" content="Portfolio of Sami Youssef -- engineering student working across Data, AI, Digital Transformation and digital products." />
+    <meta
+      property="og:title"
+      content="Sami Youssef | Data, AI & Digital Transformation"
+    />
+    <meta
+      property="og:description"
+      content="Portfolio of Sami Youssef -- engineering student working across Data, AI, Digital Transformation and digital products."
+    />
 
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
     <link
       href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
       rel="stylesheet"
     />
-    <!-- GitHub Pages SPA routing: decode the path redirected by 404.html -->
+
+    <!-- GitHub Pages SPA routing -->
     <script>
       (function () {
         var redirect = sessionStorage.redirect;
         delete sessionStorage.redirect;
+
         if (redirect && redirect !== location.href) {
           history.replaceState(null, '', redirect);
         }
       })();
     </script>
+
+    <!-- Google Analytics 4 -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+
+      function loadAnalytics() {
+        if (window.analyticsLoaded) return;
+
+        window.analyticsLoaded = true;
+
+        gtag('js', new Date());
+
+        gtag('config', 'G-NX5QJLKQFW', {
+          send_page_view: true,
+          allow_google_signals: false,
+          allow_ad_personalization_signals: false
+        });
+
+        var script = document.createElement('script');
+
+        script.async = true;
+        script.src =
+          'https://www.googletagmanager.com/gtag/js?id=G-NX5QJLKQFW';
+
+        document.head.appendChild(script);
+      }
+
+      if (localStorage.getItem('analytics_consent') === 'accepted') {
+        loadAnalytics();
+      }
+    </script>
+
+    <!-- Analytics consent styling -->
+    <style>
+      #analytics-consent {
+        position: fixed;
+        bottom: 24px;
+        left: 24px;
+        right: 24px;
+        max-width: 420px;
+        padding: 20px;
+        background: #151515;
+        color: #ffffff;
+        border: 1px solid #333333;
+        border-radius: 12px;
+        font-family: 'Kanit', sans-serif;
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+        z-index: 99999;
+      }
+
+      #analytics-consent h3 {
+        margin: 0 0 8px;
+        font-size: 18px;
+        font-weight: 500;
+      }
+
+      #analytics-consent p {
+        margin: 0 0 16px;
+        font-size: 14px;
+        line-height: 1.5;
+        color: #cccccc;
+      }
+
+      .consent-actions {
+        display: flex;
+        gap: 10px;
+      }
+
+      .consent-actions button {
+        flex: 1;
+        padding: 10px 16px;
+        border: 1px solid #555555;
+        border-radius: 6px;
+        background: #262626;
+        color: #ffffff;
+        font-family: inherit;
+        font-size: 14px;
+        cursor: pointer;
+      }
+
+      .consent-actions button:hover {
+        background: #404040;
+      }
+
+      #privacy-settings {
+        position: fixed;
+        bottom: 8px;
+        right: 12px;
+        z-index: 99998;
+        background: #151515;
+        color: #cccccc;
+        border: 1px solid #333333;
+        border-radius: 6px;
+        padding: 5px 10px;
+        font-family: 'Kanit', sans-serif;
+        font-size: 12px;
+        cursor: pointer;
+      }
+    </style>
   </head>
+
   <body>
+    <!-- React application -->
     <div id="root"></div>
+
+    <!-- Analytics consent -->
+    <div
+      id="analytics-consent"
+      role="dialog"
+      aria-label="Analytics preferences"
+      hidden
+    >
+      <h3>Privacy preferences</h3>
+
+      <p>
+        This portfolio uses optional Google Analytics cookies to
+        understand website traffic and improve the visitor experience.
+        You can accept or decline analytics tracking.
+      </p>
+
+      <div class="consent-actions">
+        <button id="accept-analytics" type="button">
+          Accept
+        </button>
+
+        <button id="decline-analytics" type="button">
+          Decline
+        </button>
+      </div>
+    </div>
+
+    <button id="privacy-settings" type="button">
+      Privacy settings
+    </button>
+
+    <!-- Consent management -->
+    <script>
+      (function () {
+        var banner = document.getElementById('analytics-consent');
+        var accept = document.getElementById('accept-analytics');
+        var decline = document.getElementById('decline-analytics');
+        var settings = document.getElementById('privacy-settings');
+
+        var consent = localStorage.getItem('analytics_consent');
+
+        if (!consent) {
+          banner.hidden = false;
+        }
+
+        accept.addEventListener('click', function () {
+          localStorage.setItem('analytics_consent', 'accepted');
+
+          window['ga-disable-G-NX5QJLKQFW'] = false;
+
+          loadAnalytics();
+
+          banner.hidden = true;
+        });
+
+        decline.addEventListener('click', function () {
+          localStorage.setItem('analytics_consent', 'declined');
+
+          window['ga-disable-G-NX5QJLKQFW'] = true;
+
+          document.cookie.split(';').forEach(function (cookie) {
+            var name = cookie.split('=')[0].trim();
+
+            if (name === '_ga' || name.indexOf('_ga_') === 0) {
+              document.cookie =
+                name + '=; Max-Age=0; path=/';
+
+              document.cookie =
+                name + '=; Max-Age=0; path=/; domain=' +
+                location.hostname;
+            }
+          });
+
+          banner.hidden = true;
+
+          if (window.analyticsLoaded) {
+            location.reload();
+          }
+        });
+
+        settings.addEventListener('click', function () {
+          banner.hidden = false;
+        });
+      })();
+    </script>
+
+    <!-- React / Vite entry point -->
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
